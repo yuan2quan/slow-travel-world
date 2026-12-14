@@ -1,0 +1,50 @@
+[
+  {
+    "id": "usa",
+    "name": "美国之旅",
+    "places": "德州 · 佛州 · 拉斯维加斯",
+    "lng": -99,
+    "lat": 31,
+    "region": "usa"
+  },
+  {
+    "id": "turkey",
+    "name": "土耳其",
+    "places": "城市、古迹与山海风景",
+    "lng": 28.98,
+    "lat": 41.01,
+    "region": "asia"
+  },
+  {
+    "id": "russia",
+    "name": "俄罗斯",
+    "places": "莫斯科 · 圣彼得堡（方向待定）",
+    "lng": 37.62,
+    "lat": 55.75,
+    "region": "europe"
+  },
+  {
+    "id": "egypt",
+    "name": "埃及",
+    "places": "古埃及文明与尼罗河",
+    "lng": 31.24,
+    "lat": 30.04,
+    "region": "africa"
+  },
+  {
+    "id": "india",
+    "name": "印度",
+    "places": "历史文明 · 可考虑结合马尔代夫",
+    "lng": 77.21,
+    "lat": 28.61,
+    "region": "asia"
+  },
+  {
+    "id": "east-africa",
+    "name": "东非 Safari",
+    "places": "野生动物与草原生态 · 国家待定",
+    "lng": 36.82,
+    "lat": -1.29,
+    "region": "africa"
+  }
+]
