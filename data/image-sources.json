@@ -1,0 +1,67 @@
+[
+  {
+    "url": "https://images.unsplash.com/photo-1537531383496-f4749b8032cf?auto=format&fit=crop&w=1800&q=85",
+    "alt": "山川与河流的旅行风景",
+    "local": "assets/photo-3.jpg"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=1000&q=85",
+    "alt": "泰国目的地氛围图",
+    "local": "assets/photo-4.jpg"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=85",
+    "alt": "日本目的地氛围图",
+    "local": "assets/photo-6.jpg"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1000&q=85",
+    "alt": "阿联酋＋卡塔尔目的地氛围图",
+    "local": "assets/photo-2.jpg"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=1000&q=85",
+    "alt": "韩国目的地氛围图",
+    "local": "assets/photo-5.jpg"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=1000&q=85",
+    "alt": "新加坡＋吉隆坡＋马六甲目的地氛围图",
+    "local": "assets/photo-7.jpg"
+  },
+  {
+    "url": "https://www.civitatis.com/f/uzbekistan/taskent/galeria/plaza-registan-samarcanda.jpg",
+    "alt": "哈萨克斯坦＋乌兹别克斯坦目的地氛围图",
+    "local": "assets/photo-10.jpg"
+  },
+  {
+    "url": "https://cdn.kimkim.com/files/a/images/958438f863c0a582cd12c7d40fe2f3d113ef2f93/original-36f2de1fdfbf1ac56b4b1a998e10279d.jpg",
+    "alt": "柬埔寨＋老挝目的地氛围图",
+    "local": "assets/photo-12.jpg"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=85",
+    "alt": "巴厘岛目的地氛围图",
+    "local": "assets/photo-8.jpg"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=1000&q=85",
+    "alt": "越南目的地氛围图",
+    "local": "assets/photo-9.jpg"
+  },
+  {
+    "url": "https://www.borneoecotours.com/images/tours/gallery/danum/brl/landscape/brl-observation-tower-5.jpg",
+    "alt": "婆罗洲＋文莱目的地氛围图",
+    "local": "assets/photo-11.jpg"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=1000&q=85",
+    "alt": "意大利罗马斗兽场",
+    "local": "assets/photo-1.jpg"
+  },
+  {
+    "url": "https://www.trade.gov/sites/default/files/2019-12/Las%20Vegas%20Resized.png",
+    "alt": "拉斯维加斯城市风景",
+    "local": "assets/photo-13.png"
+  }
+]
