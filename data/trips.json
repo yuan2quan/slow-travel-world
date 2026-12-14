@@ -12,7 +12,9 @@
     "lng": 116.4,
     "lat": 39.9,
     "region": "asia",
-    "order": 1
+    "order": 1,
+    "image": "assets/great-wall.jpg",
+    "imageAlt": "长城蜿蜒于山间"
   },
   {
     "name": "韩国",

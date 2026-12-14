@@ -63,5 +63,35 @@
     "url": "https://www.trade.gov/sites/default/files/2019-12/Las%20Vegas%20Resized.png",
     "alt": "拉斯维加斯城市风景",
     "local": "assets/photo-13.png"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1400&q=85",
+    "local": "assets/india.jpg",
+    "alt": "印度泰姬陵"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1400&q=85",
+    "local": "assets/great-wall.jpg",
+    "alt": "长城蜿蜒于山间"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1513326738677-b964603b136d?auto=format&fit=crop&w=1400&q=85",
+    "local": "assets/russia.jpg",
+    "alt": "莫斯科圣瓦西里主教座堂"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1400&q=85",
+    "local": "assets/east-africa.jpg",
+    "alt": "草原上的 Safari 观光车"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1539768942893-daf53e448371?auto=format&fit=crop&w=1400&q=85",
+    "local": "assets/egypt.jpg",
+    "alt": "金字塔与沙漠夕阳"
+  },
+  {
+    "url": "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=1400&q=85",
+    "local": "assets/turkey.jpg",
+    "alt": "伊斯坦布尔加拉塔塔与城市风景"
   }
 ]

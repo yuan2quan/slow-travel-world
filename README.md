@@ -1,4 +1,8 @@
-# 和妈妈一起旅行
+# 慢游世界 · 和妈妈一起旅行
+
+**[主页访问 →](https://yuan2quan.github.io/slow-travel-world/)**
+
+[GitHub 仓库](https://github.com/yuan2quan/slow-travel-world) · [慢游中国](https://github.com/yuan2quan/slow-travel-china)
 
 一份可以慢慢实现的旅行画册：十二次正式计划（含国内古都与欧洲三国）、六次远方心愿，以及页面底部的互动目的地地图。
 
@@ -21,7 +25,7 @@ python3 -m http.server 8000
 - `data/world.svg`：目的地地图底图。
 - `scripts/build.py`：将源码与数据组合成网站入口。
 - `design/concept.png`：视觉设计参考。
-- `assets/`：页面使用的 13 张图片，随网站一同部署。
+- `assets/`：页面使用的 19 张图片，随网站一同部署。
 - `data/image-sources.json`：图片原始链接与本地文件对照。
 - `.nojekyll`：GitHub Pages 静态文件标记。
 

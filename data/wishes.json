@@ -5,7 +5,9 @@
     "places": "德州 · 佛州 · 拉斯维加斯",
     "lng": -99,
     "lat": 31,
-    "region": "usa"
+    "region": "usa",
+    "image": "assets/photo-13.png",
+    "imageAlt": "拉斯维加斯城市天际线"
   },
   {
     "id": "turkey",
@@ -13,7 +15,9 @@
     "places": "城市、古迹与山海风景",
     "lng": 28.98,
     "lat": 41.01,
-    "region": "asia"
+    "region": "asia",
+    "image": "assets/turkey.jpg",
+    "imageAlt": "伊斯坦布尔加拉塔塔与城市风景"
   },
   {
     "id": "russia",
@@ -21,7 +25,9 @@
     "places": "莫斯科 · 圣彼得堡（方向待定）",
     "lng": 37.62,
     "lat": 55.75,
-    "region": "europe"
+    "region": "europe",
+    "image": "assets/russia.jpg",
+    "imageAlt": "莫斯科圣瓦西里主教座堂"
   },
   {
     "id": "egypt",
@@ -29,7 +35,9 @@
     "places": "古埃及文明与尼罗河",
     "lng": 31.24,
     "lat": 30.04,
-    "region": "africa"
+    "region": "africa",
+    "image": "assets/egypt.jpg",
+    "imageAlt": "金字塔与沙漠夕阳"
   },
   {
     "id": "india",
@@ -37,7 +45,9 @@
     "places": "历史文明 · 可考虑结合马尔代夫",
     "lng": 77.21,
     "lat": 28.61,
-    "region": "asia"
+    "region": "asia",
+    "image": "assets/india.jpg",
+    "imageAlt": "印度泰姬陵"
   },
   {
     "id": "east-africa",
@@ -45,6 +55,8 @@
     "places": "野生动物与草原生态 · 国家待定",
     "lng": 36.82,
     "lat": -1.29,
-    "region": "africa"
+    "region": "africa",
+    "image": "assets/east-africa.jpg",
+    "imageAlt": "草原上的 Safari 观光车"
   }
 ]
