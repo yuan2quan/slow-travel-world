@@ -1,62 +1,68 @@
 [
   {
     "id": "usa",
-    "name": "美国之旅",
-    "places": "德州 · 佛州 · 拉斯维加斯",
+    "name": "美国",
+    "places": "美东 · 美西 · 德州 · 佛州 · 拉斯维加斯",
     "lng": -99,
     "lat": 31,
-    "region": "usa",
+    "region": "americas",
     "image": "assets/photo-13.png",
-    "imageAlt": "拉斯维加斯城市天际线"
+    "imageAlt": "拉斯维加斯城市天际线",
+    "time": "时间待定"
   },
   {
     "id": "russia",
     "name": "俄罗斯",
-    "places": "莫斯科 · 圣彼得堡（方向待定）",
+    "places": "莫斯科 · 圣彼得堡 · 贝加尔湖",
     "lng": 37.62,
     "lat": 55.75,
     "region": "europe",
     "image": "assets/russia.jpg",
-    "imageAlt": "莫斯科圣瓦西里主教座堂"
+    "imageAlt": "莫斯科圣瓦西里主教座堂",
+    "time": "时间待定"
   },
   {
     "id": "egypt",
     "name": "埃及",
-    "places": "古埃及文明与尼罗河",
+    "places": "古埃及文明 · 尼罗河",
     "lng": 31.24,
     "lat": 30.04,
     "region": "africa",
     "image": "assets/egypt.jpg",
-    "imageAlt": "金字塔与沙漠夕阳"
+    "imageAlt": "金字塔与沙漠夕阳",
+    "time": "时间待定"
   },
   {
     "id": "east-africa",
     "name": "东非 Safari",
-    "places": "野生动物与草原生态 · 国家待定",
+    "places": "肯尼亚 · 坦桑尼亚",
     "lng": 36.82,
     "lat": -1.29,
     "region": "africa",
     "image": "assets/east-africa.jpg",
-    "imageAlt": "草原上的 Safari 观光车"
+    "imageAlt": "草原上的 Safari 观光车",
+    "time": "时间待定"
   },
   {
     "id": "central-asia",
     "name": "中亚",
-    "places": "哈萨克斯坦 · 乌兹别克斯坦（具体路线待定）",
+    "places": "哈萨克斯坦 · 乌兹别克斯坦",
     "lng": 66.96,
     "lat": 39.65,
     "region": "asia",
     "image": "assets/photo-10.jpg",
-    "imageAlt": "撒马尔罕雷吉斯坦广场"
+    "imageAlt": "撒马尔罕雷吉斯坦广场",
+    "time": "时间待定"
   },
   {
     "id": "south-asia",
     "name": "南亚",
-    "places": "国家与路线待定",
+    "places": "印度 · 斯里兰卡 · 马尔代夫",
     "lng": 77.21,
     "lat": 28.61,
     "region": "asia",
     "image": "assets/india.jpg",
-    "imageAlt": "南亚代表景观：印度泰姬陵"
+    "imageAlt": "南亚代表景观：印度泰姬陵",
+    "time": "时间待定"
   }
 ]

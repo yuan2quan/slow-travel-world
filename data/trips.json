@@ -52,7 +52,7 @@
   {
     "name": "韩国",
     "date": "2028 · 国庆",
-    "days": 8,
+    "days": null,
     "levelTheme": "都市文化与精致生活",
     "difficulty": 4.5,
     "intro": "宫阙、街区与秋日风景，慢慢逛，慢慢吃。",
@@ -69,7 +69,7 @@
   {
     "name": "中东海湾",
     "date": "2029 · 春节",
-    "days": 9,
+    "days": null,
     "levelTheme": "未来都市与建筑",
     "difficulty": 4.8,
     "intro": "从沙漠中的天际线，到海湾畔的艺术与建筑。",
@@ -86,7 +86,7 @@
   {
     "name": "新加坡西马",
     "date": "2029 · 国庆",
-    "days": 9,
+    "days": null,
     "levelTheme": "南洋都市文明",
     "difficulty": 4,
     "intro": "花园城市、多元街区，与海峡两岸的旧时光。",
@@ -103,7 +103,7 @@
   {
     "name": "婆罗洲文莱",
     "date": "2030 · 五一",
-    "days": 10,
+    "days": null,
     "levelTheme": "热带雨林与生物多样性",
     "difficulty": 7,
     "intro": "走近雨林与野生动物，也看海岸与金色清真寺。",
@@ -120,7 +120,7 @@
   {
     "name": "日本",
     "date": "2030 · 国庆",
-    "days": 10,
+    "days": null,
     "levelTheme": "东亚现代文明",
     "difficulty": 5.5,
     "intro": "在古都街巷与现代都市之间，感受细致的日常。",
@@ -137,7 +137,7 @@
   {
     "name": "泰国",
     "date": "2031 · 春节",
-    "days": 9,
+    "days": null,
     "levelTheme": "佛教与王室文明",
     "difficulty": 5,
     "intro": "曼谷的寺院与河岸，清迈的古城与慢生活。",
@@ -154,7 +154,7 @@
   {
     "name": "巴厘岛",
     "date": "2031 · 国庆",
-    "days": 8,
+    "days": null,
     "levelTheme": "印度教文化与度假",
     "difficulty": 3.5,
     "intro": "稻田、寺庙与海风，把几天时间留给无所事事。",
@@ -171,7 +171,7 @@
   {
     "name": "高棉老挝",
     "date": "2032 · 春节",
-    "days": 10,
+    "days": null,
     "levelTheme": "吴哥文明与澜沧王国",
     "difficulty": 7.5,
     "intro": "在石刻与树影之间读吴哥，在湄公河边放慢脚步。",
@@ -188,7 +188,7 @@
   {
     "name": "越南",
     "date": "2032 · 国庆",
-    "days": 10,
+    "days": null,
     "levelTheme": "印度支那文明",
     "difficulty": 6.5,
     "intro": "老城的烟火气、海湾的山水，与殖民建筑的岁月。",
