@@ -16,9 +16,9 @@ const points=[...trips.map(t=>({id:t.id,name:t.name,lng:t.lng,lat:t.lat,region:t
 {id:idFor('阿联酋＋卡塔尔'),name:'多哈',lng:51.53,lat:25.29,region:'asia'},
 {id:idFor('新加坡＋吉隆坡＋马六甲'),name:'吉隆坡',lng:101.69,lat:3.14,region:'asia'},
 {id:idFor('新加坡＋吉隆坡＋马六甲'),name:'马六甲',lng:102.25,lat:2.19,region:'asia'},
-{id:idFor('哈萨克斯坦＋乌兹别克斯坦'),name:'阿拉木图',lng:76.89,lat:43.24,region:'asia'},
 {id:idFor('柬埔寨＋老挝'),name:'琅勃拉邦',lng:102.14,lat:19.88,region:'asia'},
-{id:idFor('婆罗洲＋文莱'),name:'文莱',lng:114.94,lat:4.9,region:'asia'},
+{id:'central-asia',name:'阿拉木图',lng:76.89,lat:43.24,region:'asia'},
+{id:idFor('东马＋文莱'),name:'文莱',lng:114.94,lat:4.9,region:'asia'},
 {id:'usa',name:'佛州',lng:-81.5,lat:28,region:'usa'},{id:'usa',name:'拉斯维加斯',lng:-115.14,lat:36.17,region:'usa'}];
 const svg=document.querySelector('#world-map'),pins=document.querySelector('#pins'),routes=document.querySelector('#routes');let region='all',selected=null;
 const xy=p=>[(p.lng+180)*3,(90-p.lat)*3];
